@@ -1,22 +1,24 @@
-# Colm Nolan | Full-Stack Web Developer
+# Colm Nolan | Full-Stack Developer
 
-Full-stack developer specialising in Python-based web applications, with experience building and deploying database-driven applications using Django, Flask, PostgreSQL, SQLAlchemy, REST APIs, and modern frontend technologies.
+Full-stack developer specialising in Python-based web applications, with practical experience building, testing and deploying database-driven applications using Django, Django REST Framework, Flask, React, TypeScript, PostgreSQL and modern frontend technologies.
 
-Currently completing a Full-Stack Software Development Diploma at UCD Professional Academy, with a focus on backend architecture, databases, authentication, API integration, testing, deployment, and scalable web application development.
+Experienced in developing REST APIs, database-backed applications, authentication systems, third-party API integrations, responsive interfaces and production deployments. Currently completing a Full-Stack Software Development Diploma at UCD Professional Academy, with a strong focus on backend architecture, frontend development, database design, testing and software engineering practices.
 
 ---
 
 # About
 
-I enjoy building applications end-to-end, from database design and backend architecture through to responsive frontend interfaces and production deployment.
+I enjoy building applications end-to-end, from database design and backend architecture through to frontend interfaces, API integration and production deployment.
 
-My projects have progressed from JavaScript frontend applications to database-backed Flask applications and larger Django applications, giving me practical experience across the full development lifecycle.
+My experience has developed from JavaScript frontend applications to Flask and Django applications, and most recently a larger full-stack project using Django REST Framework and React with TypeScript.
+
+I focus on understanding how different parts of an application connect, writing maintainable code and developing practical solutions to real-world problems.
 
 ---
 
 # Career Objective
 
-Seeking a junior full-stack developer position where I can contribute to real-world software projects while continuing to develop strong engineering practices across backend development, databases, testing, and modern web technologies.
+Seeking a junior full-stack developer or software development apprenticeship where I can contribute to real-world projects while continuing to develop my skills in backend engineering, frontend development, databases, testing and modern web technologies.
 
 ---
 
@@ -34,51 +36,79 @@ GitHub: https://github.com/ColmN-Dev
 
 # Skills & Technologies
 
-**Languages:**  
-Python, JavaScript, SQL, HTML5, CSS3
+**Languages:**
 
-**Frontend:**  
-Django Templates, Jinja2, Bootstrap, Responsive Design, DOM Manipulation, JavaScript Event Handling
+Python, JavaScript, TypeScript, SQL, HTML5, CSS3
 
-**Backend:**  
-Django, Flask, REST APIs, Django ORM, SQLAlchemy, Authentication Systems, CRUD Applications
+**Frontend:**
 
-**Databases:**  
-PostgreSQL, SQLite, Django ORM, SQLAlchemy ORM, Flask-Migrate, Alembic, Relational Database Design
+React, TypeScript, Vite, Tailwind CSS, Django Templates, Jinja2, Bootstrap, Responsive Design
 
-**Frameworks & Libraries:**  
-Django, Flask, Astro, Node.js, Flask-Login, Flask-Bcrypt, Pytest
+**Backend:**
 
-**APIs & Integration:**  
-Currents API, Google Books API, TheMealDB API, CheapShark API, REST API Integration, Cloudinary
+Django, Django REST Framework, Flask, REST APIs, Django ORM, SQLAlchemy, Authentication Systems, CRUD Applications
 
-**Testing & CI:**  
-Pytest, Django Test Framework, Test Databases, GitHub Actions
+**Databases & Caching:**
 
-**Tools & Deployment:**  
-Git, GitHub, Render, PostgreSQL, pgAdmin, Daphne, WhiteNoise, Cloudinary, Environment Configuration, VS Code
+PostgreSQL, SQLite, Neon, Redis, Django ORM, SQLAlchemy ORM, Flask-Migrate, Alembic, Relational Database Design
+
+**Frameworks & Libraries:**
+
+React, Django, Flask, Astro, Node.js, Flask-Login, Flask-Bcrypt, Pytest, React Router
+
+**APIs & Integration:**
+
+GitHub REST API, Currents API, Google Books API, TheMealDB API, CheapShark API, REST API Integration, Cloudinary
+
+**Testing & CI/CD:**
+
+Pytest, Django Test Framework, Automated Testing, Test Databases, GitHub Actions
+
+**Tools & Deployment:**
+
+Git, GitHub, Render, PostgreSQL, pgAdmin, Redis, Daphne, Gunicorn, WhiteNoise, Cloudinary, Environment Configuration, VS Code
 
 ---
 
 # Projects
 
+## Clonvix — Full-Stack Django REST & React Application
+
+🔗 [Live Demo](https://clonvix.onrender.com) · 🔗 [GitHub](https://github.com/ColmN-Dev/Clonvix)
+
+A full-stack developer portfolio and GitHub repository explorer built with Django, Django REST Framework, React, TypeScript, PostgreSQL and Redis. Integrates with the GitHub REST API to provide repository, developer and topic discovery through a responsive interface.
+
+- Developed a Django REST API backend and a separate React/TypeScript frontend using Vite
+- Integrated the GitHub REST API for repository search, user search, topic discovery and GitHub profile information
+- Built repository detail pages featuring README rendering, release information, deployment details, contributors, languages and file browsing
+- Implemented GitHub profile pages with user information, social links and profile README support
+- Developed trending repository functionality using historical repository snapshots and automated GitHub Actions workflows
+- Designed and implemented Redis caching for GitHub API responses, including repository searches, user profiles, topic searches, READMEs and trending results
+- Designed PostgreSQL database models and integrated Neon PostgreSQL for production
+- Implemented responsive interfaces using React, TypeScript and Tailwind CSS
+- Used React Router, reusable components, TypeScript interfaces and hooks to structure frontend functionality
+- Configured production deployment using Render, Gunicorn, WhiteNoise and environment-based configuration
+- Implemented automated workflows using GitHub Actions
+
+---
+
 ## NodeNexus — Full-Stack Django Application
 
 🔗 [Live Demo](https://nodenexus-htnu.onrender.com) · 🔗 [GitHub](https://github.com/ColmN-Dev/NodeNexus)
 
-A full-stack technology intelligence platform built with Django, PostgreSQL, Bootstrap, custom CSS, and vanilla JavaScript. The application aggregates technology news from the Currents API and provides category browsing, search, authentication, user profiles, bookmarks, comments, messaging, notifications, and responsive interfaces.
+A full-stack technology intelligence platform built with Django, PostgreSQL, Bootstrap, custom CSS and vanilla JavaScript. The application aggregates technology news from the Currents API and provides category browsing, search, authentication, user profiles, bookmarks, comments, messaging, notifications and responsive interfaces.
 
-- Structured the application using separate Django applications for core functionality, news aggregation, user accounts, and messaging
-- Integrated the Currents API with category-based news, search, autocomplete, filtering, caching, and pagination
-- Built a dedicated service layer for external API communication, caching, and article processing
-- Designed PostgreSQL models using Django ORM for articles, bookmarks, comments, conversations, messages, and notifications
-- Implemented authentication, password management, profiles, profile images, and account deletion
-- Developed bookmarks, nested comments and replies, user discovery, and database-backed messaging
+- Structured the application using separate Django applications for core functionality, news aggregation, user accounts and messaging
+- Integrated the Currents API with category-based news, search, autocomplete, filtering, caching and pagination
+- Built a dedicated service layer for external API communication, caching and article processing
+- Designed PostgreSQL models using Django ORM for articles, bookmarks, comments, conversations, messages and notifications
+- Implemented authentication, password management, profiles, profile images and account deletion
+- Developed bookmarks, nested comments and replies, user discovery and database-backed messaging
 - Implemented real-time notifications using Django Channels and WebSockets
-- Developed responsive interfaces using Bootstrap, custom CSS, and vanilla JavaScript
-- Added dark/light themes, mobile navigation, responsive carousels, autocomplete, and interactive profile features
+- Developed responsive interfaces using Bootstrap, custom CSS and vanilla JavaScript
+- Added dark/light themes, mobile navigation, responsive carousels, autocomplete and interactive profile features
 - Added automated Django unit tests and GitHub Actions continuous integration
-- Deployed using Render, Daphne, PostgreSQL, WhiteNoise, and Cloudinary
+- Deployed using Render, Daphne, PostgreSQL, WhiteNoise and Cloudinary
 
 ---
 
@@ -86,13 +116,13 @@ A full-stack technology intelligence platform built with Django, PostgreSQL, Boo
 
 🔗 [Live Demo](https://bibliotech-ifum.onrender.com) · 🔗 [GitHub](https://github.com/ColmN-Dev/BiblioTech)
 
-A full-stack book discovery and review platform built with Flask, PostgreSQL, SQLAlchemy, and the Google Books API.
+A full-stack book discovery and review platform built with Flask, PostgreSQL, SQLAlchemy and the Google Books API.
 
 - Structured the application using Flask's application factory pattern and Blueprint routing
-- Designed a PostgreSQL database supporting users, books, personal libraries, and reviews
+- Designed a PostgreSQL database supporting users, books, personal libraries and reviews
 - Implemented authentication using Flask-Login and Flask-Bcrypt
 - Built user library and review CRUD functionality with ownership validation
-- Integrated the Google Books API with search, autocomplete, pagination, caching, and fallback processing
+- Integrated the Google Books API with search, autocomplete, pagination, caching and fallback processing
 - Implemented database migrations using SQLAlchemy ORM and Flask-Migrate
 - Developed automated tests using Pytest and GitHub Actions continuous integration
 - Deployed the application using Render
@@ -103,7 +133,7 @@ A full-stack book discovery and review platform built with Flask, PostgreSQL, SQ
 
 🔗 [Live Demo](https://globalgrub-tsyf.onrender.com/) · 🔗 [GitHub](https://github.com/ColmN-Dev/GlobalGrub)
 
-A recipe discovery platform providing API-powered search, authentication, and personalised user features.
+A recipe discovery platform providing API-powered search, authentication and personalised user features.
 
 - Implemented secure authentication with Flask-Bcrypt
 - Integrated TheMealDB REST API for dynamic recipe discovery
